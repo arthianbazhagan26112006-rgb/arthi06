@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adhithi Academy | Full Stack MEAN Course Hub</title>
+    <meta name="description"
+        content="Master MongoDB, Express.js, Angular, and Node.js (MEAN Stack) with Senior Trainer Arthi A at Adhithi Academy, Porayar. Interactive templates, tracking, and certification quizzes.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Backdrop overlay for slide drawer -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Navigation Header -->
+    <header class="glass">
+        <div class="container navbar">
+            <a href="#" class="brand">
+                <span class="brand-logo">ADHITHI ACADEMY</span>
+                <span class="brand-badge">MEAN Stack Hub</span>
+            </a>
+
+            <div class="header-progress-container">
+                <div class="header-progress-bar">
+                    <div id="header-progress-fill" class="header-progress-fill"></div>
+                </div>
+                <span id="progress-text" class="progress-text">0% COMPLETED</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container">
+
+        <!-- Hero Section & Stats -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <h1>Become a <span>Full-Stack MEAN</span> Developer</h1>
+                    <p>Master MongoDB, Express.js, Angular, and Node.js (MEAN Stack) under the expert guidance of
+                        <strong>Arthi A (Senior Trainer)</strong> at <strong>Adhithi Academy</strong>. Learn to build
+                        flexible databases, scale robust backend servers, deploy dynamic Angular user interfaces, and
+                        orchestrate secure architectures.
+                    </p>
+                    <p
+                        style="font-size: 13px; color: var(--text-secondary); margin-top: 10px; display: flex; align-items: center; gap: 6px;">
+                        <span>📍 New Street, Porayar - 609109</span>
+                        <span style="color: var(--text-muted);">|</span>
+                        <span>🎓 Certified Trainer: Arthi A</span>
+                    </p>
+                </div>
+
+                <div class="glass dashboard-stats">
+                    <div class="stat-item">
+                        <div id="stat-started" class="stat-num">Not Started</div>
+                        <div class="stat-label">Course Status</div>
+                    </div>
+                    <div class="stat-item"
+                        style="border-left: 1px solid var(--border-color); border-right: 1px solid var(--border-color);">
+                        <div id="stat-completed" class="stat-num">0/16</div>
+                        <div class="stat-label">Topics Finished</div>
+                    </div>
+                    <div class="stat-item">
+                        <div id="stat-overall" class="stat-num">0%</div>
+                        <div class="stat-label">Progress</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Selector Grid -->
+        <section class="tech-selector">
+            <!-- MongoDB Card -->
+            <div class="tech-card glass" data-tech="mongodb">
+                <div class="tech-icon-container" style="color: var(--mongodb-color)">🍃</div>
+                <h3>MongoDB</h3>
+                <p>NoSQL Document DB</p>
+                <div class="tech-card-progress">
+                    <span>Progress</span>
+                    <span id="pct-mongodb">0%</span>
+                </div>
+                <div class="tech-card-progress-bar">
+                    <div id="fill-mongodb" class="tech-card-progress-fill"></div>
+                </div>
+            </div>
+
+            <!-- Express Card -->
+            <div class="tech-card glass" data-tech="express">
+                <div class="tech-icon-container" style="color: var(--express-color)">🚂</div>
+                <h3>Express.js</h3>
+                <p>Minimal Server Router</p>
+                <div class="tech-card-progress">
+                    <span>Progress</span>
+                    <span id="pct-express">0%</span>
+                </div>
+                <div class="tech-card-progress-bar">
+                    <div id="fill-express" class="tech-card-progress-fill"></div>
+                </div>
+            </div>
+
+            <!-- Angular Card (Starts as active highlight) -->
+            <div class="tech-card glass active-angular" data-tech="angular">
+                <div class="tech-icon-container" style="color: var(--angular-color)">🅰️</div>
+                <h3>Angular</h3>
+                <p>Dynamic Client Framework</p>
+                <div class="tech-card-progress">
+                    <span>Progress</span>
+                    <span id="pct-angular">0%</span>
+                </div>
+                <div class="tech-card-progress-bar">
+                    <div id="fill-angular" class="tech-card-progress-fill"></div>
+                </div>
+            </div>
+
+            <!-- Node Card -->
+            <div class="tech-card glass" data-tech="node">
+                <div class="tech-icon-container" style="color: var(--node-color)">🟢</div>
+                <h3>Node.js</h3>
+                <p>Backend V8 Runtime</p>
+                <div class="tech-card-progress">
+                    <span>Progress</span>
+                    <span id="pct-node">0%</span>
+                </div>
+                <div class="tech-card-progress-bar">
+                    <div id="fill-node" class="tech-card-progress-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Interactive Workspace Grid -->
+        <section class="workspace-grid">
+
+            <!-- Left Side: Syllabus Modules -->
+            <div class="modules-container">
+                <div class="section-header">
+                    <h2 id="syllabus-title"><span class="tech-dot"></span> Learning Modules</h2>
+                </div>
+
+                <div id="modules-wrapper" class="modules-wrapper">
+                    <!-- Populated dynamically via Javascript -->
+                </div>
+            </div>
+
+            <!-- Right Side: Interactive Playground Panel -->
+            <div class="interactive-panel">
+
+                <!-- Terminal Command Simulator -->
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span id="terminal-title" class="terminal-title">Sandbox Code Terminal</span>
+                    </div>
+                    <div id="terminal-body" class="terminal-body">
+                        <div class="terminal-line terminal-output">MEAN Environment Shell initialized. [Adhithi Academy
+                            Portal]</div>
+                        <div class="terminal-line terminal-output">Type <strong>help</strong> to see available sandbox
+                            commands.</div>
+
+                        <!-- Persistent Prompt Input Line -->
+                        <div class="terminal-input-line">
+                            <span id="prompt-span" class="prompt"
+                                style="color: var(--angular-color); font-weight: bold;">$</span>
+                            <input type="text" id="cmd-input" class="terminal-cmd-input" placeholder="Type a command..."
+                                autofocus autocomplete="off" spellcheck="false">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architectural Data Flow Diagram -->
+                <div class="flow-diagram-container glass">
+                    <h3>
+                        <span>MEAN Communication Architecture</span>
+                        <span style="font-size: 11px; font-weight: 500; color: var(--text-muted);">SELECT NODE TO
+                            ANALYZE</span>
+                    </h3>
+                    <div class="flow-diagram">
+                        <!-- Angular Client Node -->
+                        <div class="flow-node active-angular" data-node="angular">
+                            🅰️
+                            <span>Angular Client</span>
+                        </div>
+
+                        <!-- Arrow Angular -> Express -->
+                        <div class="flow-arrow" id="arrow-angular-express">
+                            <span class="arrow-label">HTTP API Request</span>
+                            <span class="arrow-line"></span>
+                        </div>
+
+                        <!-- Express Server Node -->
+                        <div class="flow-node" data-node="express">
+                            🚂
+                            <span>Express API</span>
+                        </div>
+
+                        <!-- Arrow Express -> MongoDB -->
+                        <div class="flow-arrow" id="arrow-express-mongodb">
+                            <span class="arrow-label">Mongoose Query</span>
+                            <span class="arrow-line"></span>
+                        </div>
+
+                        <!-- MongoDB Database Node -->
+                        <div class="flow-node" data-node="mongodb">
+                            🍃
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                    <!-- Node Description Area -->
+                    <div id="flow-desc-text" class="flow-description">
+                        Select nodes above to trace request-response cycles. Run <strong>node server.js</strong> in
+                        terminal sandbox to connect backend services!
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Interactive Quiz Portal -->
+        <section class="quiz-section">
+            <div id="quiz-card" class="quiz-card glass">
+
+                <!-- Initial Welcome Quiz panel -->
+                <div id="quiz-intro" class="quiz-intro">
+                    <h3 id="quiz-title">Take Angular Quiz</h3>
+                    <p>Test your knowledge on this technology to validate your learning progress and earn a
+                        qualification badge.</p>
+                    <button class="btn-glow" onclick="startQuiz()">START QUIZ</button>
+                </div>
+
+                <!-- Active Question panel -->
+                <div id="quiz-question-container" class="quiz-question-container">
+                    <div class="quiz-question-header">
+                        <span id="quiz-progress-text" class="quiz-progress">Question 1 of 3</span>
+                        <span class="brand-badge"
+                            style="border-color: var(--tech-accent); color: var(--tech-accent);">Quiz Active</span>
+                    </div>
+                    <div id="quiz-question" class="quiz-question">What is an Angular Component?</div>
+                    <div id="quiz-options" class="quiz-options">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+
+                    <div id="quiz-feedback" class="quiz-feedback"></div>
+
+                    <div class="quiz-nav">
+                        <button id="btn-next" class="btn-glow">CHECK ANSWER</button>
+                    </div>
+                </div>
+
+                <!-- Certificate Display Frame -->
+                <div id="certificate-container" class="certificate-container">
+                    <div class="certificate-border">
+                        <div class="certificate-badge">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>This credential certifies that</p>
+
+                        <!-- Name input container for personalized certificates -->
+                        <div id="cert-name-input-container" style="margin-bottom: 20px;">
+                            <input type="text" id="student-name-input" placeholder="Enter your full name"
+                                style="padding: 10px 16px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(0,0,0,0.3); color: var(--text-primary); font-family: var(--font-sans); outline: none; margin-bottom: 12px; font-size: 14px;"
+                                autocomplete="off">
+                            <br>
+                            <button class="btn-glow" style="padding: 8px 20px; font-size: 12px;"
+                                onclick="generateCertificateWithName()">GENERATE CERTIFICATE</button>
+                        </div>
+
+                        <div id="cert-display-area" style="display: none;">
+                            <div id="cert-student-name" class="certificate-student-name">STUDENT NAME</div>
+                            <p>has successfully completed the structured MEAN stack curriculum for</p>
+                            <h3 id="cert-course-name" style="font-weight: 700; margin-bottom: 24px;">Angular Course
+                                Certification</h3>
+                            <div class="certificate-footer">
+                                <span>SENIOR TRAINER: ARTHI A</span>
+                                <span>ACADEMY: ADHITHI ACADEMY</span>
+                                <span id="cert-uid">ID: MEAN-8X8B90A</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-glow" style="margin-top: 12px;" onclick="resetQuiz()">RETAKE QUIZ</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Practical Project Build Hub -->
+        <section class="project-hub">
+            <div class="project-card glass">
+                <h2>🧱 Capstone Guide: MEAN Task Planner App</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 16px;">Step-by-step implementation showing how
+                    MongoDB, Express, Angular, and Node link together inside a real-world project.</p>
+
+                <div class="project-grid">
+                    <!-- Steps Menu list -->
+                    <div id="project-steps-list" class="project-steps">
+                        <!-- Loaded dynamically via JS -->
+                    </div>
+
+                    <!-- Steps Content panel -->
+                    <div class="project-content">
+                        <h4 id="project-title">Initialize Server</h4>
+                        <p id="project-desc" style="color: var(--text-secondary); font-size: 14px;">Set up node
+                            directory and server.js file endpoints.</p>
+                        <div class="code-container">
+                            <div class="code-header">
+                                <span>JavaScript (Node.js)</span>
+                            </div>
+                            <pre class="code-block" id="project-code" style="max-height: 240px; overflow-y: auto;">
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Adhithi Academy | Senior Trainer: <a href="Arthi.html"
+                    style="text-decoration: underline; color: var(--tech-accent);">Arthi A</a> | New Street, Porayar -
+                609109</p>
+        </div>
+    </footer>
+
+    <!-- Slide Drawer for Details view -->
+    <aside id="drawer" class="drawer">
+        <div class="drawer-header">
+            <h3 id="drawer-title">Topic Detail</h3>
+            <button id="drawer-close" class="drawer-close" aria-label="Close drawer">&times;</button>
+        </div>
+
+        <div class="drawer-content">
+            <span id="drawer-tag" class="drawer-tag">Angular</span>
+
+            <p id="drawer-desc" class="drawer-text">Detailed explanation goes here.</p>
+
+            <div class="code-container">
+                <div class="code-header">
+                    <span>CODE DEMO</span>
+                    <button class="btn-copy" onclick="copyCodeFromDrawer()">COPY</button>
+                </div>
+                <pre class="code-block" id="drawer-code"></pre>
+            </div>
+
+            <div id="drawer-challenge" class="challenge-box">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

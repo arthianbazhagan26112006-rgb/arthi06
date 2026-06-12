@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTHI A | Cyber Security Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<header>
+    <nav>
+        <h2 class="logo">ARTHI A</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="terminal">
+            <p>> Initializing Portfolio...</p>
+            <p>> Access Granted</p>
+            <p>> Welcome, Visitor</p>
+        </div>
+
+        <h1>I'M ARTHI A</h1>
+        <h3 class="typing"></h3>
+
+        <p>
+            Livewire Learner | MERN Stack Developer |
+            Ethical Hacking | Cyber Security | Python Developer
+        </p>
+
+        <a href="#contact" class="btn">Connect With Me</a>
+    </section>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am <strong>ARTHI A</strong>, a passionate learner from
+            Livewire India. I enjoy developing modern web applications
+            using the MERN stack and exploring the world of Ethical Hacking,
+            Cyber Security, and Python programming.
+
+            My goal is to build secure, efficient, and user-friendly
+            applications while continuously improving my technical skills.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>MERN Stack</h3>
+            <p>MongoDB, Express.js, React.js, Node.js</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Cyber Security</h3>
+            <p>Network Security, Web Security, Security Awareness</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Ethical Hacking</h3>
+            <p>Vulnerability Assessment & Security Testing</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Automation, Scripting, Problem Solving</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Cyber Security Dashboard</h3>
+        <p>Security monitoring dashboard using modern web technologies.</p>
+    </div>
+
+    <div class="card">
+        <h3>MERN Web Application</h3>
+        <p>Full-stack application built using MongoDB, Express, React and Node.js.</p>
+    </div>
+
+    <div class="card">
+        <h3>Python Automation Tool</h3>
+        <p>Automated repetitive tasks using Python scripting.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card">
+        <p>Email: yourmail@example.com</p>
+        <p>Location: Tamil Nadu, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ARTHI A | Cyber Security Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
